@@ -4,11 +4,11 @@
 
 ## Download
 
-| Platform | File |
+| Platform | Choose in Link |
 |---|---|
-| Android 5.0 or later | [Recevlt-1.1.apk](https://github.com/iTsTimeCoder/Recevlt/releases/latest/download/Recevlt-1.1.apk) |
-| Windows 10 or later (64-bit) | [Recevlt-1.1.exe](https://github.com/iTsTimeCoder/Recevlt/releases/latest/download/Recevlt-1.1.exe) |
-| Linux x86_64 (Ubuntu 24.04 or newer) | [Recevlt-1.1-linux-x86_64.tar.gz](https://github.com/iTsTimeCoder/Recevlt/releases/latest/download/Recevlt-1.1-linux-x86_64.tar.gz) |
+| Android 5.0 or later | [Recevlt-1.1.apk](https://github.com/iTsTimeCoder/Recevlt/releases) |
+| Windows 10 or later (64-bit) | [Recevlt-1.1.exe](https://github.com/iTsTimeCoder/Recevlt/releases) |
+| Linux x86_64 (Ubuntu 24.04 or newer) | [Recevlt-1.1-linux-x86_64.tar.gz](https://github.com/iTsTimeCoder/Recevlt/releases) |
 
 iOS is not available.
 
